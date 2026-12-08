@@ -1,0 +1,15 @@
+name: CI Github Actions
+
+on: push
+
+jobs:
+  test:
+    name: Student Grade Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Run unit tests
+        run: python3 -m unittest -v test_grade
