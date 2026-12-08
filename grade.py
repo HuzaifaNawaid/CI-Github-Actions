@@ -1,6 +1,6 @@
 def calculate_grade(marks):
     if marks >= 80:
-        return "B"
+        return "A"
     elif marks >= 70:
         return "B"
     elif marks >= 60:
